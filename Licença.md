@@ -3,7 +3,7 @@ A utilização do **MENA** pressupõe a aceitação da seguinte licença:
 <pre>
 MIT License
 
-Copyright (c) 2020 hugofpsilva
+Copyright (c) 2016-2021 hugofpsilva
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
