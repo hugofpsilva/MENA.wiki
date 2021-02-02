@@ -6,8 +6,9 @@
   2. [App vs PWA](https://github.com/hugofpsilva/MENA/wiki/App-vs-PWA)
   3. [Atualizações](https://github.com/hugofpsilva/MENA/wiki/Atualiza%C3%A7%C3%B5es)
   4. [Acesso e Autenticação](https://github.com/hugofpsilva/MENA/wiki/Acesso-e-Autentica%C3%A7%C3%A3o)
-  5. [Funcionalidades]()
-  6. [Ajuda]()
+  5. [Layout](https://github.com/hugofpsilva/MENA/wiki/Layout)
+  6. [Funcionalidades]()
+  7. [Ajuda]()
 
 #### Como utilizar
   1. [Consultar Escala]()
