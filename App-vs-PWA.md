@@ -2,7 +2,7 @@ A pergunta mais feita ao longo dos anos sobre o MENA é, sem dúvida, **porque �
 
 A resposta é simples: para desenvolver o MENA como aplicação nativa seria necessário desenvolver *n* MENAs diferentes em número igual ao de sistemas operativos que se quisesse suportar, o que não é viável.
 
-Da forma como está implementado, em formato PWA (página web "instalável"), o MENA é simples de desenvolver e manter e pode ser usado em qualquer sistema que consiga correr um browser como o Edge, Chrome, Firefox ou Safari (entre outros), utilizando uma única versão de código.
+Da forma como está implementado, em formato PWA (*progressive web app*, uma página web "instalável"), o MENA é simples de desenvolver e manter e pode ser usado em qualquer sistema que consiga correr um browser como o Edge, Chrome, Firefox ou Safari (entre outros), utilizando uma única versão de código.
 
 Se o MENA fosse uma aplicação nativa e se quisesse suportar, por exemplo, Android, iOS (iPhones) e Windows, seriam necessárias três versões diferentes do MENA, uma escrita em Java/Kotlin para Android, outra em Swift para iOS, e ainda outra em C#/C++ para o Windows.
 
