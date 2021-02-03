@@ -8,7 +8,7 @@
   4. [Acesso e Autenticação](https://github.com/hugofpsilva/MENA/wiki/Acesso-e-Autentica%C3%A7%C3%A3o)
   5. [Layout](https://github.com/hugofpsilva/MENA/wiki/Layout)
   6. [Funcionalidades](https://github.com/hugofpsilva/MENA/wiki/Funcionalidades)
-  7. [Ajuda](https://github.com/hugofpsilva/MENA/wiki/Ajuda)
+  7. [Suporte](https://github.com/hugofpsilva/MENA/wiki/Suporte)
 
 #### Como utilizar
   1. [Consultar Escala]()
