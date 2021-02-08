@@ -1,1 +1,1 @@
-Início
+[Início](https://github.com/hugofpsilva/MENA/wiki)
