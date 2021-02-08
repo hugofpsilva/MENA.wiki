@@ -4,8 +4,6 @@ O **MENA** é uma [***progressive web app***](https://en.wikipedia.org/wiki/Prog
 
 Permite também às chefias e às equipas das Escalas consultarem as escalas dos respetivos funcionários.
 
-Desde fevereiro de 2021 é também, para os CTAs do CONTATL, a plataforma de registos de verificações do Crash Alarm de LPAZ.
-
 Surgiu como um projeto pessoal com o objectivo de permitir o que até então era impossível, a consulta da própria escala ~~em tempo real~~ fora da empresa.
 
 > Para evitar constrangimentos aos servidores da empresa, o **MENA** não permite a consulta de escalas em tempo real, é apenas sincronizado com as bases de dados da empresa várias vezes por dia.
