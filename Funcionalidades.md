@@ -13,5 +13,5 @@ Os dados de cada utilizador podem ser:
 6. *Deteta e permite a consulta de alterações feitas à escala do utilizador pelas Escalas, assim como permite ao utilizador receber notificações quando estas alterações são detetadas;*
 7. *Permite a consulta do histórico de trocas do utilizador conforme este se apresenta na base de dados da NAV, assim como permite ao utilizador efetuar alterações locais (não interferindo com a base de dados da NAV) a esse histórico;*
 8. *Permite a consulta de estatísticas sobre a escala do utilizador.* **As chefias têm acesso às estatísticas dos seus funcionários;**
-9. *Permite a consulta dos dados pessoais existentes no MENA sobre o utilizador.*
+9. *Permite a consulta dos dados pessoais existentes no MENA sobre o utilizador, assim como permite ao utilizador alterar a sua palavra-chave.*
 10. *Permite exportar a escala do utilizador para o formato iCal, para utilização em calendários externos;*
